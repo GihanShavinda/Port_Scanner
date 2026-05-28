@@ -1,0 +1,25 @@
+# Port Scanner — Dependencies
+# Install with: pip install -r requirements.txt
+
+colorama==0.4.6   # Cross-platform colorized terminal output
+
+# Built-in libraries used (no install needed):
+#   socket            — TCP connections
+#   concurrent.futures — threading
+#   argparse          — CLI argument parsing
+#   datetime          — timestamps
+
+# ── Usage examples ────────────────────────────────────────────────────────────
+# Basic scan (ports 1–1024):
+#   python cli.py --target scanme.nmap.org
+#
+# Custom range:
+#   python cli.py --target 192.168.1.1 --start 20 --end 500
+#
+# Save to file:
+#   python cli.py --target scanme.nmap.org --output results.txt
+#
+# All options:
+#   python cli.py --target <host> --start <port> --end <port> --timeout 0.5 --threads 100 --output report.txt
+#
+# Legal test target: scanme.nmap.org (provided by the Nmap team for testing)
